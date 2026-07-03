@@ -30,7 +30,6 @@ Le mode bridge permet de placer les machines virtuelles sur le même réseau que
 
 🔐 Mesures de sécurité
 
-- Mise en place d’une politique de mot de passe renforcée
 - Désactivation de l’invite de commande (cmd) via GPO
 - Blocage de l’accès au panneau de configuration
 - Restriction des droits utilisateurs
@@ -57,23 +56,29 @@ Le mode bridge permet de placer les machines virtuelles sur le même réseau que
 
 Création du domaine
 
-(insérer image)
+<img width="1035" height="778" alt="Capture d&#39;écran 2026-07-02 072918" src="https://github.com/user-attachments/assets/54e80cb8-2964-4692-aac8-0104e3e58beb" />
+
 
 Organisation des utilisateurs (OU)
 
-(insérer image)
+<img width="753" height="528" alt="Capture d&#39;écran 2026-07-02 103637" src="https://github.com/user-attachments/assets/d1a034db-4b9a-4a4c-80ad-a53a2a51df70" />
+
 
 Configuration des GPO
 
-(insérer image)
+<img width="1028" height="771" alt="Capture d&#39;écran 2026-07-02 104709" src="https://github.com/user-attachments/assets/b17d4ab1-ed3c-4ac9-834c-099a9f5dd320" />
+
 
 Vérification des stratégies
 
-(insérer image)
+<img width="977" height="500" alt="Capture d&#39;écran 2026-07-02 104814" src="https://github.com/user-attachments/assets/78550ecb-9c89-4890-8bd1-00c0886fd852" />
+
 
 Résultat sur le poste client
 
-(insérer image)
+<img width="983" height="512" alt="Capture d&#39;écran 2026-07-02 105315" src="https://github.com/user-attachments/assets/8bb78697-6c04-4e9d-867d-f6cea43e831f" />
+
+<img width="705" height="190" alt="Capture d&#39;écran 2026-07-02 105332" src="https://github.com/user-attachments/assets/a3bd70e0-e179-4999-9e16-7b2a30eff3ac" />
 
 ---
 
